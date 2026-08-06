@@ -190,7 +190,7 @@ export default function PasukanPage() {
         {teamCategories.map((group, index) => (
           <div key={index} className="space-y-6">
             
-            {/* Tajuk Kategori yang Jelas dan Berkelompok */}
+            {/* Tajuk Kategori */}
             <div className="bg-zinc-900 text-white px-6 py-4 rounded-xl shadow-md border-l-8 border-red-600">
               <h2 className="text-lg md:text-xl font-black tracking-wide uppercase">
                 {group.categoryTitle}
@@ -204,26 +204,36 @@ export default function PasukanPage() {
                   key={member.id} 
                   className="group relative bg-gradient-to-b from-red-950 to-zinc-950 rounded-2xl overflow-hidden shadow-md border border-zinc-800/50 aspect-[3/4] flex flex-col justify-end transition-transform duration-300 hover:scale-[1.02] hover:shadow-xl"
                 >
-                  {/* Ikon Indikator Kecil di Penjuru Atas Kanan */}
-                  <div className="absolute top-3 right-3 z-25 select-none opacity-90">
-                    <div className="flex gap-1 items-center bg-black/60 px-2 py-1 rounded-md backdrop-blur-sm border border-white/10 text-[10px] text-zinc-300 font-semibold tracking-wider">
-                      IKHTIAR
+                  {/* Logo Khat Rasmi Yayasan di Penjuru Atas Kanan */}
+                  <div className="absolute top-3 right-3 z-25 select-none opacity-90 transition-opacity duration-300 group-hover:opacity-100">
+                    <div className="bg-black/70 p-1.5 rounded-lg backdrop-blur-md border border-white/15 w-8 h-8 flex items-center justify-center shadow-md">
+                      <svg viewBox="0 0 300 450" className="w-full h-full fill-red-600">
+                        <path d="M110 50 H130 V400 H110 Z" />
+                        <path d="M170 50 H190 V400 H170 Z" />
+                        <path d="M60 120 H90 V300 H60 Z" />
+                        <path d="M210 170 H240 V380 H210 Z" />
+                        <path d="M125 30 L140 45 L125 60 L110 45 Z" fill="#000" />
+                        <path d="M165 30 L180 45 L165 60 L150 45 Z" fill="#000" />
+                        <path d="M195 70 L210 85 L195 100 L180 85 Z" fill="#000" />
+                        <path d="M105 410 L120 425 L105 440 L90 425 Z" fill="#000" />
+                        <path d="M140 410 L155 425 L140 440 L125 425 Z" fill="#000" />
+                      </svg>
                     </div>
                   </div>
 
-                  {/* Gambar Ahli */}
+                  {/* Gambar Ahli dengan Kesan Hitam Putih (Grayscale) ke Berwarna (Color) Bila Hover */}
                   <div className="absolute inset-0 w-full h-full">
                     <img 
                       src={member.image} 
                       alt={member.name}
-                      className="w-full h-full object-cover object-center opacity-90 transition-all duration-500 group-hover:scale-105"
+                      className="w-full h-full object-cover object-center grayscale contrast-125 group-hover:grayscale-0 group-hover:contrast-100 transition-all duration-500 group-hover:scale-105"
                     />
                     {/* Gradient shading bawah kad untuk teks */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent"></div>
+                    <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
                   </div>
 
                   {/* Informasi Nama & Jawatan di Bawah */}
-                  <div className="relative z-10 p-5 space-y-1 text-white bg-gradient-to-t from-black/90 via-black/60 to-transparent pt-8">
+                  <div className="relative z-10 p-5 space-y-1 text-white bg-gradient-to-t from-black/95 via-black/70 to-transparent pt-8">
                     <h3 className="font-bold text-sm md:text-base tracking-wide text-zinc-100 line-clamp-2">
                       {member.name}
                     </h3>
