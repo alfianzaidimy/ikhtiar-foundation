@@ -18,7 +18,7 @@ const teamCategories = [
         id: 2,
         name: 'Khairul Azar Bin Omar',
         role: 'Pengasas / Timbalan Pengerusi',
-        image: '/edit.png',
+        image: '/team/KAO.png',
       },
     ],
   },
@@ -153,7 +153,7 @@ const teamCategories = [
         id: 22,
         name: 'Alfian Zaidi Bin Mohamad Yusof',
         role: 'Pengurus Digital IKHTIAR Foundation',
-        image: '/team/edy.png',
+        image: '/team/edyz.png',
       },
       {
         id: 23,
