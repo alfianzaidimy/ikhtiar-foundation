@@ -204,24 +204,13 @@ export default function PasukanPage() {
                   key={member.id} 
                   className="group relative bg-gradient-to-b from-red-950 to-zinc-950 rounded-2xl overflow-hidden shadow-md border border-zinc-800/50 aspect-[3/4] flex flex-col justify-end transition-transform duration-300 hover:scale-[1.02] hover:shadow-xl"
                 >
-                  {/* Logo Khat Rasmi Transparan di Penjuru Atas Kanan */}
-                  <div className="absolute top-3 right-3 z-25 select-none opacity-90 transition-opacity duration-300 group-hover:opacity-100 drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">
-                    <svg viewBox="0 0 400 500" className="w-8 h-10">
-                      {/* Batang Utama & Lengkungan Bentuk Khat Merah */}
-                      <path d="M120,60 L120,380 C120,395 135,410 150,410 L150,60 Z" fill="#dc2626" />
-                      <path d="M175,60 L175,380 C175,395 190,410 205,410 L205,60 Z" fill="#dc2626" />
-                      <path d="M75,130 L105,130 L105,300 L90,315 L75,300 Z" fill="#dc2626" />
-                      <path d="M225,180 L255,180 L255,360 L240,375 L225,360 Z" fill="#dc2626" />
-                      <path d="M255,360 L285,360 L285,390 L225,390 Z" fill="#dc2626" />
-                      <path d="M95,60 L125,60 L125,90 L95,90 Z" fill="#dc2626" />
-
-                      {/* Titik-titik Hitam di Atas dan Bawah */}
-                      <polygon points="120,25 135,40 120,55 105,40" fill="#000000" />
-                      <polygon points="150,25 165,40 150,55 135,40" fill="#000000" />
-                      <polygon points="195,55 210,70 195,85 180,70" fill="#000000" />
-                      <polygon points="115,430 130,445 115,460 100,445" fill="#000000" />
-                      <polygon points="145,430 160,445 145,460 130,445" fill="#000000" />
-                    </svg>
+                  {/* Logo Rasmi di Penjuru Atas Kanan */}
+                  <div className="absolute top-3 right-3 z-20 select-none opacity-95 transition-transform duration-300 group-hover:scale-105 drop-shadow-[0_2px_6px_rgba(0,0,0,0.85)]">
+                    <img
+                      src="/smalllogo.svg"
+                      alt="Logo Rasmi Ikhtiar Foundation"
+                      className="w-8 h-10 object-contain"
+                    />
                   </div>
 
                   {/* Gambar Ahli Penuh Berwarna */}
