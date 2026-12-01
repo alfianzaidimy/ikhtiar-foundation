@@ -82,7 +82,7 @@ const teamCategories = [
         id: 11,
         name: 'Nik Norbaizura Binti Nik Wil',
         role: 'Penolong Setiausaha Kehormat',
-        image: '/team/Nik.jpg',
+        image: '/team/nik.png',
       },
       {
         id: 12,
