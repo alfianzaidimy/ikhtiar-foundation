@@ -112,7 +112,7 @@ const teamCategories = [
         id: 16,
         name: 'Osmainiza Binti Osman',
         role: 'Penolong Setiausaha Eksekutif (Pengurusan Rekod Program dan Keahlian)',
-        image: '/team/OSMAINIZA.png',
+        image: '/team/mye.png',
       },
     ],
   },
