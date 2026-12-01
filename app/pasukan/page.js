@@ -88,7 +88,7 @@ const teamCategories = [
         id: 12,
         name: "'Aizul Kamil Bin Ibrahim",
         role: 'Bendahari Kehormat',
-        image: '/team/Aizul.jpg',
+        image: '/team/aizul.png',
       },
       {
         id: 13,
