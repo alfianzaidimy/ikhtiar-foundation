@@ -59,7 +59,7 @@ const teamCategories = [
         id: 8,
         name: 'Syed Amiruddeen Bin Mohd Shaid',
         role: 'Ahli Lembaga Pemegang Amanah',
-        image: '/team/syed.png',
+        image: '/team/syed1.png',
       },
       {
         id: 9,
