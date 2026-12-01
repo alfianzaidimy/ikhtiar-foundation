@@ -76,7 +76,7 @@ const teamCategories = [
         id: 10,
         name: 'Khadijah Binti Ishak',
         role: 'Setiausaha Kehormat',
-        image: '/team/Khadija.jpg',
+        image: '/team/DJ.png',
       },
       {
         id: 11,
