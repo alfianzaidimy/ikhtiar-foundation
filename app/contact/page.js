@@ -1,11 +1,6 @@
-"use client";
-
-import { useState } from "react";
+'use client';
 
 export default function ContactPage() {
-  // State untuk mengawal buka/tutup modal QR Code
-  const [showQR, setShowQR] = useState(false);
-
   return (
     <div className="bg-zinc-50 min-h-screen font-sans">
       
@@ -40,7 +35,7 @@ export default function ContactPage() {
               </p>
             </div>
 
-            {/* Kad Bank Perbadanan dengan Butang QR */}
+            {/* Kad Bank Perbadanan */}
             <div className="bg-zinc-900 text-white p-6 md:p-8 rounded-2xl shadow-lg border border-zinc-800 relative overflow-hidden space-y-6">
               <div className="absolute right-4 top-4 text-4xl opacity-10 font-bold select-none">BANKING</div>
               
@@ -58,23 +53,6 @@ export default function ContactPage() {
                   <span className="text-xs uppercase font-bold tracking-wider text-zinc-400">Nombor Akaun</span>
                   <p className="text-sm md:text-base font-mono font-bold tracking-xl text-red-400">11-0194685-2</p>
                 </div>
-              </div>
-
-              {/* Butang Scan QR Code Baru */}
-              <div className="pt-2">
-                <button
-                  onClick={() => setShowQR(true)}
-                  className="inline-flex items-center gap-2 px-4 py-2.5 bg-zinc-800 hover:bg-zinc-700 active:bg-zinc-700 border border-zinc-700 text-xs font-bold uppercase tracking-wider rounded-xl transition-all shadow-sm group text-red-400"
-                >
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4 text-red-500 group-hover:scale-110 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z" />
-                  </svg>
-                  Papar QR Code Imbasan
-                </button>
-              </div>
-
-              <div className="bg-zinc-800/60 p-4 rounded-xl border border-zinc-700/50 text-xs text-zinc-400 leading-relaxed">
-                💡 <strong>Nota Resit Pelepasan Cukai:</strong> Sila simpan bukti pindahan wang (*receipt*) anda dan hantarkan salinan digital tersebut ke emel rasmi kami untuk tujuan rekod penyerahan resit rasmi yayasan.
               </div>
             </div>
 
@@ -181,41 +159,6 @@ export default function ContactPage() {
 
         </div>
       </section>
-
-      {/* 3. MODAL POP-UP QR CODE INTERAKTIF */}
-      {showQR && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm transition-all animate-fade-in">
-          <div className="relative bg-white rounded-2xl max-w-sm w-full p-6 text-center shadow-2xl border border-zinc-100 space-y-4">
-            
-            {/* Tajuk Pop-up */}
-            <div>
-              <h3 className="text-lg font-bold text-zinc-900">QR Code DuitNow</h3>
-              <p className="text-xs text-zinc-500">Ikhtiar Foundation Malaysia (Bank Rakyat)</p>
-            </div>
-
-            {/* Gambar QR Code */}
-            <div className="bg-zinc-50 p-4 rounded-xl border border-zinc-200 flex justify-center items-center aspect-square w-full max-w-[240px] mx-auto">
-              <img 
-                src="/qr-bank.png"  // <-- Letakkan gambar file QR code DuitNow Bie di sini
-                alt="DuitNow QR Code Ikhtiar Foundation" 
-                className="w-full h-full object-contain"
-              />
-            </div>
-
-            <p className="text-[11px] text-zinc-500 leading-normal">
-              Imbas kod QR di atas menggunakan aplikasi perbankan mudah alih (*Mobile Banking*) atau e-dompet anda untuk membuat sumbangan langsung.
-            </p>
-
-            {/* Butang Tutup Pop-up */}
-            <button
-              onClick={() => setShowQR(false)}
-              className="w-full py-2.5 bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-bold tracking-wider uppercase rounded-xl transition-colors focus:outline-none"
-            >
-              Tutup Paparan
-            </button>
-          </div>
-        </div>
-      )}
 
     </div>
   );

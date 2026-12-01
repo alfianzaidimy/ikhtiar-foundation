@@ -94,7 +94,7 @@ const teamCategories = [
         id: 13,
         name: 'Nilenurnilam Binti Ahmad',
         role: 'Penolong Bendahari Kehormat',
-        image: '/edit.png',
+        image: '/team/NILENURNILAM.png',
       },
       {
         id: 14,
@@ -112,7 +112,7 @@ const teamCategories = [
         id: 16,
         name: 'Osmainiza Binti Osman',
         role: 'Penolong Setiausaha Eksekutif (Pengurusan Rekod Program dan Keahlian)',
-        image: '/edit.png',
+        image: '/team/OSMAINIZA.png',
       },
     ],
   },
@@ -152,7 +152,7 @@ const teamCategories = [
       {
         id: 22,
         name: 'Alfian Zaidi Bin Mohamad Yusof',
-        role: 'Pengurus Digital',
+        role: 'Pengurus Digital IKHTIAR Foundation',
         image: '/team/edy.png',
       },
       {
@@ -204,21 +204,24 @@ export default function PasukanPage() {
                   key={member.id} 
                   className="group relative bg-gradient-to-b from-red-950 to-zinc-950 rounded-2xl overflow-hidden shadow-md border border-zinc-800/50 aspect-[3/4] flex flex-col justify-end transition-transform duration-300 hover:scale-[1.02] hover:shadow-xl"
                 >
-                  {/* Logo Khat Rasmi Yayasan di Penjuru Atas Kanan */}
-                  <div className="absolute top-3 right-3 z-25 select-none opacity-90 transition-opacity duration-300 group-hover:opacity-100">
-                    <div className="bg-black/70 p-1.5 rounded-lg backdrop-blur-md border border-white/15 w-8 h-8 flex items-center justify-center shadow-md">
-                      <svg viewBox="0 0 300 450" className="w-full h-full fill-red-600">
-                        <path d="M110 50 H130 V400 H110 Z" />
-                        <path d="M170 50 H190 V400 H170 Z" />
-                        <path d="M60 120 H90 V300 H60 Z" />
-                        <path d="M210 170 H240 V380 H210 Z" />
-                        <path d="M125 30 L140 45 L125 60 L110 45 Z" fill="#000" />
-                        <path d="M165 30 L180 45 L165 60 L150 45 Z" fill="#000" />
-                        <path d="M195 70 L210 85 L195 100 L180 85 Z" fill="#000" />
-                        <path d="M105 410 L120 425 L105 440 L90 425 Z" fill="#000" />
-                        <path d="M140 410 L155 425 L140 440 L125 425 Z" fill="#000" />
-                      </svg>
-                    </div>
+                  {/* Logo Khat Rasmi Transparan di Penjuru Atas Kanan */}
+                  <div className="absolute top-3 right-3 z-25 select-none opacity-90 transition-opacity duration-300 group-hover:opacity-100 drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]">
+                    <svg viewBox="0 0 400 500" className="w-8 h-10">
+                      {/* Batang Utama & Lengkungan Bentuk Khat Merah */}
+                      <path d="M120,60 L120,380 C120,395 135,410 150,410 L150,60 Z" fill="#dc2626" />
+                      <path d="M175,60 L175,380 C175,395 190,410 205,410 L205,60 Z" fill="#dc2626" />
+                      <path d="M75,130 L105,130 L105,300 L90,315 L75,300 Z" fill="#dc2626" />
+                      <path d="M225,180 L255,180 L255,360 L240,375 L225,360 Z" fill="#dc2626" />
+                      <path d="M255,360 L285,360 L285,390 L225,390 Z" fill="#dc2626" />
+                      <path d="M95,60 L125,60 L125,90 L95,90 Z" fill="#dc2626" />
+
+                      {/* Titik-titik Hitam di Atas dan Bawah */}
+                      <polygon points="120,25 135,40 120,55 105,40" fill="#000000" />
+                      <polygon points="150,25 165,40 150,55 135,40" fill="#000000" />
+                      <polygon points="195,55 210,70 195,85 180,70" fill="#000000" />
+                      <polygon points="115,430 130,445 115,460 100,445" fill="#000000" />
+                      <polygon points="145,430 160,445 145,460 130,445" fill="#000000" />
+                    </svg>
                   </div>
 
                   {/* Gambar Ahli dengan Kesan Hitam Putih (Grayscale) ke Berwarna (Color) Bila Hover */}

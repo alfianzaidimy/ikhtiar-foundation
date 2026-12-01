@@ -89,7 +89,7 @@ export default function Footer() {
               <div className="flex space-x-4">
                 {/* Facebook */}
                 <a
-                  href="https://www.facebook.com/profile.php?id=100088326274474" 
+                  href="https://www.facebook.com/ikhtiarfoundation" 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-zinc-900 hover:bg-red-600 text-gray-400 hover:text-white p-2.5 rounded-full transition-all duration-300"
