@@ -53,7 +53,7 @@ const teamCategories = [
         id: 7,
         name: 'Ahmad Abdul Hadi Bin Hamzah',
         role: 'Ahli Lembaga Pemegang Amanah',
-        image: '/edit.png',
+        image: '/team/hadi.png',
       },
       {
         id: 8,
@@ -135,7 +135,7 @@ const teamCategories = [
         id: 19,
         name: 'Syed Muhammad Afiff Bin Sayed Zakaria',
         role: 'Pengurus Komunikasi Korporat',
-        image: '/edit.png',
+        image: '/team/syed.png',
       },
       {
         id: 20,
