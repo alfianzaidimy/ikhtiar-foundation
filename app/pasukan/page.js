@@ -224,12 +224,12 @@ export default function PasukanPage() {
                     </svg>
                   </div>
 
-                  {/* Gambar Ahli dengan Kesan Hitam Putih (Grayscale) ke Berwarna (Color) Bila Hover */}
+                  {/* Gambar Ahli Penuh Berwarna */}
                   <div className="absolute inset-0 w-full h-full">
                     <img 
                       src={member.image} 
                       alt={member.name}
-                      className="w-full h-full object-cover object-center grayscale contrast-125 group-hover:grayscale-0 group-hover:contrast-100 transition-all duration-500 group-hover:scale-105"
+                      className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                     />
                     {/* Gradient shading bawah kad untuk teks */}
                     <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
