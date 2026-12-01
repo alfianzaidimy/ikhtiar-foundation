@@ -12,7 +12,7 @@ const teamCategories = [
         id: 1,
         name: "Dato' Seri Dr. Ahmad Jailani Bin Muhamed Yunus",
         role: 'Pengasas / Pengerusi',
-        image: '/team/DS_Ahmad_Jailani.png',
+        image: '/team/Ahmad_Jailani.png',
       },
       {
         id: 2,
