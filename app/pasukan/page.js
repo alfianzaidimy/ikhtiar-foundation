@@ -59,7 +59,7 @@ const teamCategories = [
         id: 8,
         name: 'Syed Amiruddeen Bin Mohd Shaid',
         role: 'Ahli Lembaga Pemegang Amanah',
-        image: '/edit.png',
+        image: '/team/syed.png',
       },
       {
         id: 9,
@@ -135,7 +135,7 @@ const teamCategories = [
         id: 19,
         name: 'Syed Muhammad Afiff Bin Sayed Zakaria',
         role: 'Pengurus Komunikasi Korporat',
-        image: '/team/syed.png',
+        image: '/edit.png',
       },
       {
         id: 20,
