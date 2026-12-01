@@ -90,7 +90,7 @@ export default function ContactPage() {
                 <div className="pt-2 border-t border-zinc-100 grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <p className="flex items-center gap-2">
                     <span>📧</span>
-                    <span className="font-medium text-zinc-800">info@ikhtiarfoundation.org.my</span>
+                    <span className="font-medium text-zinc-800">ikhtiarfoundation@gmail.com</span>
                   </p>
                   <p className="flex items-center gap-2">
                     <span>📞</span>
