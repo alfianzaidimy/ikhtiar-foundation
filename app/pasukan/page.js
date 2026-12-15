@@ -100,7 +100,7 @@ const teamCategories = [
         id: 14,
         name: 'Nurul Ain Binti Abd Rahman',
         role: 'Setiausaha Eksekutif',
-        image: '/edit.png',
+        image: '/team/nurul.jpeg',
       },
       {
         id: 15,
