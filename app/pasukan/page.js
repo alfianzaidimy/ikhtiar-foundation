@@ -106,7 +106,7 @@ const teamCategories = [
         id: 15,
         name: 'Nur Ilyani Syuhada Binti Nasri',
         role: 'Setiausaha Eksekutif II',
-        image: '/edit.png',
+        image: '/team/ilyani.jpeg',
       },
       {
         id: 16,
