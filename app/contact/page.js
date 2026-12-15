@@ -42,4 +42,169 @@ export default function ContactPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
           
-          {/* Kiri: Info Ur
+          {/* Kiri: Info Urusan Bank & Alamat Rasmi */}
+          <div className="space-y-8">
+            <div className="space-y-3">
+              <h2 className="text-2xl font-bold text-zinc-900 tracking-tight border-l-4 border-red-600 pl-4">
+                Maklumat Akaun Rasmi
+              </h2>
+              <p className="text-zinc-600 text-sm leading-relaxed">
+                Bagi memastikan audit kewangan yang telus, sila pastikan semua transaksi sumbangan tunai dipindahkan terus ke akaun bank utama milik yayasan di bawah:
+              </p>
+            </div>
+
+            {/* Kad Bank Perbadanan */}
+            <div className="bg-zinc-900 text-white p-6 md:p-8 rounded-2xl shadow-lg border border-zinc-800 relative overflow-hidden space-y-6">
+              <div className="absolute right-4 top-4 text-4xl opacity-10 font-bold select-none">BANKING</div>
+              
+              <div className="space-y-1">
+                <span className="text-xs uppercase font-bold tracking-wider text-red-500">Nama Pemegang Akaun</span>
+                <p className="text-base md:text-lg font-bold tracking-wide">IKHTIAR FOUNDATION MALAYSIA</p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2">
+                <div className="space-y-1">
+                  <span className="text-xs uppercase font-bold tracking-wider text-zinc-400">Nama Bank</span>
+                  <p className="text-sm md:text-base font-semibold">Bank Kerjasama Rakyat</p>
+                </div>
+                <div className="space-y-1">
+                  <span className="text-xs uppercase font-bold tracking-wider text-zinc-400">Nombor Akaun</span>
+                  <p className="text-sm md:text-base font-mono font-bold tracking-xl text-red-400">11-0194685-2</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Alamat Berdaftar & Surat Menyurat */}
+            <div className="bg-white p-6 md:p-8 rounded-2xl border border-zinc-200 space-y-6 shadow-sm">
+              <h3 className="text-xl font-bold text-zinc-950 tracking-tight border-l-4 border-red-600 pl-4">
+                Alamat Berdaftar & Surat Menyurat
+              </h3>
+              
+              <div className="space-y-5 text-zinc-600 text-xs md:text-sm">
+                <div className="flex items-start gap-3 bg-zinc-50 p-3.5 rounded-xl border border-zinc-100">
+                  <span className="text-lg mt-0.5">🏢</span>
+                  <div>
+                    <h4 className="font-bold text-zinc-900 text-sm mb-1">Pejabat Operasi IF</h4>
+                    <p className="leading-relaxed">No. 71A, Aras 2, Jalan Diplomatik, Presint Diplomatik, 62050 Putrajaya.</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3 bg-zinc-50 p-3.5 rounded-xl border border-zinc-100">
+                  <span className="text-lg mt-0.5">📍</span>
+                  <div>
+                    <h4 className="font-bold text-zinc-900 text-sm mb-1">Cawangan Perak</h4>
+                    <p className="leading-relaxed">No. 71, Batu 28½, Padang Ampang, 33000 Kuala Kangsar, Perak.</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3 bg-zinc-50 p-3.5 rounded-xl border border-zinc-100">
+                  <span className="text-lg mt-0.5">📍</span>
+                  <div>
+                    <h4 className="font-bold text-zinc-900 text-sm mb-1">Cawangan Selangor</h4>
+                    <p className="leading-relaxed">B-17-15, Blok B, Lakeview Apartment, Taman Jasa Perwira, Batu Caves, 68100 Selayang, Selangor.</p>
+                  </div>
+                </div>
+
+                {/* Emel & Talian WhatsApp Rasmi */}
+                <div className="pt-4 border-t border-zinc-100 space-y-4">
+                  <p className="flex items-center gap-2">
+                    <span>📧</span>
+                    <a
+                      href="mailto:ikhtiarfoundation@gmail.com"
+                      className="font-medium text-zinc-800 hover:text-red-600 transition-colors"
+                    >
+                      ikhtiarfoundation@gmail.com
+                    </a>
+                  </p>
+
+                  <div className="space-y-2.5">
+                    <p className="text-xs font-bold uppercase tracking-wider text-zinc-500">
+                      Talian WhatsApp Pertanyaan
+                    </p>
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                      {whatsappContacts.map((person) => (
+                        <a
+                          key={person.waLink}
+                          href={person.waLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex flex-col justify-between p-3 rounded-xl bg-emerald-50/70 hover:bg-emerald-100/80 border border-emerald-200/80 transition-colors group"
+                        >
+                          <span className="text-xs font-bold text-zinc-900 group-hover:text-emerald-800">
+                            {person.name}
+                          </span>
+                          <span className="text-xs font-mono font-semibold text-emerald-700 mt-1 flex items-center gap-1">
+                            <span>💬</span>
+                            <span>{person.displayNumber}</span>
+                          </span>
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Kanan: Borang Mesej Digital */}
+          <div className="bg-white p-6 md:p-8 rounded-2xl border border-zinc-200 shadow-sm space-y-6">
+            <div className="space-y-1">
+              <h3 className="text-xl font-bold text-zinc-950 tracking-tight">Hantar Mesej Segera</h3>
+              <p className="text-zinc-500 text-xs md:text-sm">
+                Mempunyai cadangan usahasama, aduan, atau rujukan kes asnaf? Isi borang ringkas ini.
+              </p>
+            </div>
+
+            <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="space-y-1.5">
+                  <label className="text-xs font-bold text-zinc-700 uppercase">Nama Penuh</label>
+                  <input 
+                    type="text" 
+                    placeholder="Contoh: Alfian Zaidi" 
+                    className="w-full px-4 py-2.5 rounded-lg border border-zinc-200 text-sm focus:outline-none focus:ring-2 focus:ring-red-500 bg-zinc-50/50"
+                  />
+                </div>
+                <div className="space-y-1.5">
+                  <label className="text-xs font-bold text-zinc-700 uppercase">Alamat Emel</label>
+                  <input 
+                    type="email" 
+                    placeholder="contoh@emel.com" 
+                    className="w-full px-4 py-2.5 rounded-lg border border-zinc-200 text-sm focus:outline-none focus:ring-2 focus:ring-red-500 bg-zinc-50/50"
+                  />
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <label className="text-xs font-bold text-zinc-700 uppercase">Subjek / Tujuan</label>
+                <input 
+                  type="text" 
+                  placeholder="Pertanyaan Sumbangan / Rujukan Kes Asnaf" 
+                  className="w-full px-4 py-2.5 rounded-lg border border-zinc-200 text-sm focus:outline-none focus:ring-2 focus:ring-red-500 bg-zinc-50/50"
+                />
+              </div>
+
+              <div className="space-y-1.5">
+                <label className="text-xs font-bold text-zinc-700 uppercase">Mesej / Perincian</label>
+                <textarea 
+                  rows="4" 
+                  placeholder="Tuliskan mesej atau perincian kes anda di sini..." 
+                  className="w-full px-4 py-2.5 rounded-lg border border-zinc-200 text-sm focus:outline-none focus:ring-2 focus:ring-red-500 bg-zinc-50/50 resize-none"
+                ></textarea>
+              </div>
+
+              <button 
+                type="submit" 
+                className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3 px-4 rounded-lg text-sm transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
+              >
+                Hantar Mesej
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  );
+}
