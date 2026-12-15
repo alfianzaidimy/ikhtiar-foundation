@@ -94,7 +94,7 @@ const teamCategories = [
         id: 13,
         name: 'Nilenurnilam Binti Ahmad',
         role: 'Penolong Bendahari Kehormat',
-        image: '/team/NILENURNILAM.png',
+        image: '/team/nilam.jpeg',
       },
       {
         id: 14,
